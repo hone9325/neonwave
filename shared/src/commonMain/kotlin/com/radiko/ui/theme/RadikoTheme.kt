@@ -168,7 +168,7 @@ object RadikoPalettes {
         line = NipponColors.Shironeri.copy(alpha = 0.10f),
         lineStrong = NipponColors.Shironeri.copy(alpha = 0.18f),
         lineHover = NipponColors.Wasurenagusa,
-        progress = NipponColors.Wasurenagusa,
+        progress = NipponColors.Karakurenai,
         track = NipponColors.Shironeri.copy(alpha = 0.08f),
         icon = NipponColors.Shironeri.copy(alpha = 0.84f),
         mapEdge = NipponColors.Shironeri.copy(alpha = 0.24f),
