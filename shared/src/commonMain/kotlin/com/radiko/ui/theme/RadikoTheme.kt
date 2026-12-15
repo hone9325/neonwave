@@ -38,13 +38,13 @@ import radiko_app.shared.generated.resources.noto_sans_jp_regular
  */
 object NipponColors {
     /** 韓紅花：主题色，只表示「当前 / 选中 / 正在播」。 */
-    val Karakurenai = Color(0xFFD0104C)
+    val Karakurenai = Color(0xFF3D8068)
     val Gofun = Color(0xFFFFFFFB) // 胡粉
     val Shironeri = Color(0xFFFCFAF2) // 白練
     val Shironezumi = Color(0xFFBDC0BA) // 白鼠
     val Ginnezumi = Color(0xFF91989F) // 銀鼠
     val Nibi = Color(0xFF656765) // 鈍
-    val Sumi = Color(0xFF1C1C1C) // 墨
+    val Sumi = Color(0xFF080B0A) // 墨
     val Ro = Color(0xFF0C0C0C) // 呂
     val Ruri = Color(0xFF005CAF) // 瑠璃
     val Konjyo = Color(0xFF113285) // 紺青
